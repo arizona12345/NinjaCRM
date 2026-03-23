@@ -1,0 +1,30 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "http://49.249.28.218:8098",
+      "localStorage": [
+        {
+          "name": "role_decrypt",
+          "value": "ROLE_ADMIN"
+        },
+        {
+          "name": "jwt",
+          "value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJybWd5YW50cmEiLCJleHAiOjE3NzM4ODgwNTUsImlhdCI6MTc3Mzg1MjA1NX0.ZINlmBOW5y-L5qNWmnT2wMlStXmkhyflYVS14QSYxF0"
+        },
+        {
+          "name": "role",
+          "value": "U2FsdGVkX19xZeK2PMWT1kUSNbZZ3HrB4HoHUsJ4UvU="
+        },
+        {
+          "name": "username",
+          "value": "U2FsdGVkX1+osjVKkfSZ0RamWXX+acAGptea/OgIo3o="
+        },
+        {
+          "name": "username_decrypt",
+          "value": "rmgyantra"
+        }
+      ]
+    }
+  ]
+}
